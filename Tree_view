@@ -1,0 +1,194 @@
+AI Coding
+│
+├── Module 1 — AI-Assisted Development Basics
+│   │
+│   ├── Introduction to AI Coding
+│   │   ├── What is AI-Assisted Development?
+│   │   ├── How LLMs Generate Code
+│   │   ├── Strengths
+│   │   └── Weaknesses
+│   │
+│   ├── AI Coding Assistants
+│   │   ├── IDE Assistants
+│   │   ├── Chat-Based Assistants
+│   │   └── Agentic Assistants
+│   │
+│   ├── Code Generation vs Code Completion
+│   │   ├── Autocomplete
+│   │   ├── Whole-Function Generation
+│   │   ├── Multi-File Generation
+│   │   └── Agent Workflows
+│   │
+│   ├── Prompting for Code
+│   │   ├── Natural Language → Code
+│   │   ├── Asking for Implementations
+│   │   └── Specifying Languages
+│   │
+│   └── Understanding AI-Generated Code
+│       ├── Reading Generated Code
+│       ├── Trust but Verify
+│       └── When Not to Accept Suggestions
+│
+├── Module 2 — Prompt Engineering for Coding
+│   │
+│   ├── Writing Good Coding Prompts
+│   │   ├── Clear Objectives
+│   │   ├── Desired Output
+│   │   └── Input / Output Examples
+│   │
+│   ├── Providing Context
+│   │   ├── Existing Code
+│   │   ├── Project Structure
+│   │   ├── Constraints
+│   │   └── Libraries
+│   │
+│   ├── Specifying Constraints
+│   │   ├── Performance
+│   │   ├── Memory
+│   │   ├── Readability
+│   │   ├── Security
+│   │   └── Style
+│   │
+│   ├── Iterative Prompting
+│   │   ├── Refinement
+│   │   ├── Follow-up Prompts
+│   │   └── Incremental Development
+│   │
+│   ├── Asking for Explanations
+│   │   ├── Explain Code
+│   │   ├── Explain Algorithms
+│   │   ├── Explain Architecture
+│   │   └── Explain Complexity
+│   │
+│   └── Refactoring Prompts
+│       ├── Improve Readability
+│       ├── Reduce Duplication
+│       ├── Optimize Performance
+│       └── Convert Styles
+│
+├── Module 3 — Reading & Validating AI Code
+│   │
+│   ├── Reading Unfamiliar Code
+│   │   ├── Entry Points
+│   │   ├── Function Tracing
+│   │   └── Dependency Tracing
+│   │
+│   ├── Logical Validation
+│   │   ├── Incorrect Logic
+│   │   ├── Missing Conditions
+│   │   └── Wrong Assumptions
+│   │
+│   ├── Security Validation
+│   │   ├── Injection Vulnerabilities
+│   │   ├── Unsafe Deserialization
+│   │   ├── Secret Exposure
+│   │   └── Input Validation
+│   │
+│   ├── Output Validation
+│   │   ├── Expected Outputs
+│   │   ├── Edge Cases
+│   │   └── Error Handling
+│   │
+│   └── Testing AI Code
+│       ├── Unit Tests
+│       ├── Integration Tests
+│       ├── Manual Testing
+│       └── Regression Testing
+│
+├── Module 4 — Refactoring with AI
+│   │
+│   ├── Code Simplification
+│   │   ├── Remove Redundancy
+│   │   ├── Simplify Conditions
+│   │   └── Reduce Nesting
+│   │
+│   ├── Improving Readability
+│   │   ├── Better Naming
+│   │   ├── Documentation
+│   │   ├── Comments
+│   │   └── Formatting
+│   │
+│   ├── Performance Optimization
+│   │   ├── Algorithm Improvements
+│   │   ├── Data Structures
+│   │   └── Memory Optimization
+│   │
+│   ├── Modularization
+│   │   ├── Extract Functions
+│   │   ├── Split Modules
+│   │   └── Reusable Utilities
+│   │
+│   └── Converting Scripts into Packages
+│       ├── Folder Structure
+│       ├── CLI Support
+│       ├── Packaging
+│       └── Configuration
+│
+├── Module 5 — Debugging with AI
+│   │
+│   ├── Understanding Errors
+│   │   ├── Stack Traces
+│   │   ├── Exceptions
+│   │   ├── Runtime Errors
+│   │   └── Compilation Errors
+│   │
+│   ├── Hypothesis-Driven Debugging
+│   │   ├── Reproduce Issue
+│   │   ├── Form Hypothesis
+│   │   ├── Test Hypothesis
+│   │   └── Verify Fix
+│   │
+│   ├── Step-by-Step Reasoning
+│   │   ├── Execution Flow
+│   │   ├── Variable Tracking
+│   │   └── State Analysis
+│   │
+│   ├── Edge Cases
+│   │   ├── Boundary Values
+│   │   ├── Null Handling
+│   │   ├── Empty Inputs
+│   │   └── Invalid Data
+│   │
+│   └── Root Cause Analysis
+│       ├── Symptoms vs Causes
+│       ├── Dependency Issues
+│       └── Environment Issues
+│
+├── Module 6 — AI for Learning Codebases
+│   │
+│   ├── Summarizing Large Codebases
+│   ├── Explaining Functions & Modules
+│   ├── Architecture Overviews
+│   └── Navigating Unfamiliar Repositories
+│
+├── Module 7 — AI for Data & ML Code
+│   │
+│   ├── Data Preprocessing
+│   ├── Feature Engineering
+│   ├── Model Training Pipelines
+│   ├── Evaluation Code
+│   └── Experiment Scripts
+│
+├── Module 8 — AI for Automation
+│   │
+│   ├── Script Generation
+│   ├── Workflow Automation
+│   ├── Data Pipeline Scripts
+│   ├── DevOps Scripts
+│   └── Documentation Automation
+│
+├── Module 9 — AI Coding Tools Awareness
+│   │
+│   ├── IDE-Based AI Assistants
+│   ├── Chat-Based Coding Assistants
+│   ├── CLI-Based AI Tools
+│   └── Code Review Assistants
+│
+└── Module 10 — Limitations of AI Coding
+    │
+    ├── Hallucinated APIs
+    ├── Outdated Patterns
+    ├── Overconfidence in Incorrect Code
+    ├── Dependency Mismatches
+    ├── Privacy & Security Considerations
+    └── AI Coding Best Practices
